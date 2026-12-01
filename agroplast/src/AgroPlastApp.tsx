@@ -1,5 +1,5 @@
-import React, { useState, useEffect } from 'react';
-import { Leaf, Recycle, Coins, TrendingUp, Award, ShoppingCart, QrCode, ArrowRight, Users, Factory, Wallet, Gift, BarChart3, CheckCircle } from 'lucide-react';
+import { useState, useEffect } from 'react';
+import { Leaf, Recycle, Coins, TrendingUp, Award, QrCode, ArrowRight, Factory, Wallet, Gift, BarChart3 } from 'lucide-react';
 
 const AgroPlastApp = () => {
   const [screen, setScreen] = useState('welcome');
@@ -366,6 +366,14 @@ const AgroPlastApp = () => {
           </button>
         </div>
       </div>
+    </div>
+  );
+
+  return (
+    <div className="font-sans">
+      {screen === 'welcome' && <WelcomeScreen />}
+      {screen === 'login' && <LoginScreen />}
+      {screen === 'dashboard' && <DashboardScreen />}
     </div>
   );
 };
